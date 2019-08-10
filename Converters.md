@@ -38,6 +38,6 @@ try {
     // can be ignored if you are sure you have a corresponding converter registered (or for standard converters).
 }
 ```
-This method can also throw a ConversionException, which can be intercepted as well, but it is rather recommended to [use a global errorhandler](Error Handling).
+This method can also throw a ConversionException, which can be intercepted as well, but it is rather recommended to [use a global errorhandler](Error-Handling).
 
 If you find yourself to specifically need a `Converter`, while not actually needing to convert something, you can directly get the converter by using `Converters.findConverter(Class<T>)`.
