@@ -30,7 +30,7 @@ public void execute(Context ctx, ArgType1 argName1, ArgType2 argName2, ArgType3.
 }
 ```
 
-For further information on how arguments can be handled see [Converters](Converters) or [Argument Parsing](Argument Parsing)
+For further information on how arguments can be handled see [Converters](Converters) or [Argument Parsing](Argument-Parsing)
 
 ### Registering commands
 
