@@ -1,4 +1,4 @@
-Converters are a system to automatically convert text into Java objects. This mostly used for converting the arguments of commands, but also for converting awaited text, or user input you got through other means. This conversion isn't automatic, but rather you have to register a `Converter` for every type you want to use as command argument (etc). There are some pre-instlled types, like: 
+Converters are a system to automatically convert text into Java objects. This mostly used for converting the arguments of commands, but also for converting awaited text, or user input you got through other means. This conversion isn't automatic, but rather you have to register a `Converter` for every type you want to use as command argument (etc). There are some pre-installed types, like: 
 
  - `String`
  - `Boolean` and `bool`
