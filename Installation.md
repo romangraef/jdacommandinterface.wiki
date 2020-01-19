@@ -26,3 +26,5 @@ dependencies {
 ```
 
 Replace version with `-SNAPSHOT` to get a snapshot from the master branch instead of a stable release.
+
+Latest ![GitHub release (latest by date)](https://img.shields.io/github/v/release/romangraef/jdacommandinterface)
